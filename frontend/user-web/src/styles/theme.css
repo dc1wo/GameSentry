@@ -1,0 +1,30 @@
+/**
+ * 用户端主题：暗色视觉风格（与原型设计方向一致）。
+ */
+:root {
+  --gs-bg: #0f1218;
+  --gs-bg-soft: #151b24;
+  --gs-card: #1a2230;
+  --gs-border: #263243;
+  --gs-text: #e6edf6;
+  --gs-text-secondary: #8fa0b3;
+  --gs-primary: #4dabf7;
+  --gs-success: #51cf66;
+  --gs-warning: #fcc419;
+  --gs-danger: #ff6b6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--gs-bg);
+  color: var(--gs-text);
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}

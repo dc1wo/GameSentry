@@ -1,0 +1,10 @@
+{
+  "name": "@gamesentry/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GameSentry 前端共享类型与工具（跨应用共享内容，不共享登录态）",
+  "type": "module",
+  "exports": {
+    "./types": "./src/types/api.ts"
+  }
+}

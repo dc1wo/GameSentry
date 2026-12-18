@@ -1,0 +1,26 @@
+# 构建产物
+target/
+dist/
+node_modules/
+*.local
+
+# 环境变量与密钥（禁止提交）
+.env
+deploy/.env
+*.env
+!.env.example
+
+# IDE / 编辑器
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# 日志与临时文件
+*.log
+logs/
+tmp/
+.DS_Store
+
+# Docker 卷数据（不应提交）
+docker-volumes/

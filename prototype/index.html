@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameSentry · 多游戏情报与抽卡规划哨站</title>
+  <meta name="description" content="GameSentry 用户端交互原型：资讯聚合、活动/卡池日历提醒、个人角色同步与抽卡规划。">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/user.css">
+</head>
+<body class="user-app">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/news" aria-label="GameSentry 首页">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>GameSentry</strong>
+          <span>多游戏情报哨站</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a class="nav-link" data-nav="news" href="#/news">资讯</a>
+        <a class="nav-link" data-nav="calendar" href="#/calendar">日历</a>
+        <a class="nav-link" data-nav="gacha" href="#/gacha">抽卡规划</a>
+        <a class="nav-link" data-nav="characters" href="#/characters">我的角色</a>
+        <a class="nav-link" data-nav="feedback" href="#/feedback">反馈</a>
+      </nav>
+
+      <div class="header-right">
+        <button class="bell-btn" id="bell-btn" type="button" data-action="open-drawer" aria-label="消息与提醒" title="消息与提醒">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 8a6 6 0 10-12 0c0 7-3 8-3 8h18s-3-1-3-8"></path>
+            <path d="M13.7 20a2 2 0 01-3.4 0"></path>
+          </svg>
+          <span class="bell-badge" id="bell-badge">0</span>
+        </button>
+        <div class="auth-slot" id="auth-slot"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="view" class="container" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <span>GameSentry 原型演示 · 页面内资讯、活动与卡池信息均为交互演示数据，保存在本地浏览器</span>
+    <div class="footer-actions">
+      <a href="admin.html">管理平台入口 →</a>
+      <button type="button" class="footer-reset" data-action="reset-demo">重置演示数据</button>
+    </div>
+  </footer>
+
+  <div id="drawer-root"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="assertive"></div>
+
+  <noscript>本原型需要启用 JavaScript 才能体验交互。</noscript>
+
+  <script src="js/mock-data.js"></script>
+  <script src="js/user.js"></script>
+</body>
+</html>

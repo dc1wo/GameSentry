@@ -1,0 +1,64 @@
+/**
+ * 管理平台主题样式（与 prototype/css/admin.css 视觉风格对齐）。
+ * 深色侧边栏 + 浅色内容区，主色调为青绿色系。
+ */
+
+:root {
+  --bg: #f2f5fa;
+  --bg-soft: #e9eef6;
+  --text: #0f172a;
+  --text-soft: #334155;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --primary: #0f766e;
+  --primary-hover: #0d5f59;
+  --primary-ink: #ffffff;
+  --primary-soft: #ccfbf1;
+  --success: #047857;
+  --success-soft: #d1fae5;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --danger: #be123c;
+  --danger-soft: #ffe4e6;
+  --info: #1d4ed8;
+  --info-soft: #dbeafe;
+  --violet: #6d28d9;
+  --violet-soft: #ede9fe;
+
+  --sidebar-bg: #0b1223;
+  --sidebar-text: #94a3b8;
+  --sidebar-text-active: #5eead4;
+  --sidebar-hover: rgba(148, 163, 184, 0.1);
+  --sidebar-active: rgba(45, 212, 191, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Element Plus 变量覆盖，使组件风格与管理平台一致 */
+.el-button--primary {
+  --el-button-bg-color: var(--primary);
+  --el-button-border-color: var(--primary);
+  --el-button-hover-bg-color: var(--primary-hover);
+  --el-button-hover-border-color: var(--primary-hover);
+}
+
+.el-menu {
+  border-right: none;
+}
