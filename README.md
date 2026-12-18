@@ -30,12 +30,12 @@ GameSentry/
 
 ## 环境要求
 
-| 组件 | 版本 | 说明 |
-|---|---|---|
-| JDK | 21 LTS | 后端编译运行（Maven 编译目标 release 21） |
-| Maven | 3.6.3+ | 后端构建 |
-| Node.js | 18+ | 前端构建（已验证 v26） |
-| Docker | Compose v2 | 基础设施部署 |
+| 组件    | 版本       | 说明                                      |
+| ------- | ---------- | ----------------------------------------- |
+| JDK     | 21 LTS     | 后端编译运行（Maven 编译目标 release 21） |
+| Maven   | 3.6.3+     | 后端构建                                  |
+| Node.js | 18+        | 前端构建（已验证 v26）                    |
+| Docker  | Compose v2 | 基础设施部署                              |
 
 ## 快速开始
 
@@ -47,12 +47,12 @@ docker compose -f deploy/docker-compose.yml up -d
 
 默认端口（仅绑定 127.0.0.1）：
 
-| 服务 | 端口 | 默认账号 | 默认密码 |
-|---|---|---|---|
-| MySQL | 3306 | root / gamesentry | gamesentry_root_dev / gamesentry_mysql_dev |
-| Redis | 6379 | — | gamesentry_redis_dev |
-| MinIO API | 9000 | gamesentry | gamesentry_minio_dev |
-| MinIO 控制台 | 9001 | gamesentry | gamesentry_minio_dev |
+| 服务         | 端口 | 默认账号          | 默认密码                                   |
+| ------------ | ---- | ----------------- | ------------------------------------------ |
+| MySQL        | 3306 | root / gamesentry | gamesentry_root_dev / gamesentry_mysql_dev |
+| Redis        | 6379 | —                 | gamesentry_redis_dev                       |
+| MinIO API    | 9000 | gamesentry        | gamesentry_minio_dev                       |
+| MinIO 控制台 | 9001 | gamesentry        | gamesentry_minio_dev                       |
 
 生产环境请复制 `deploy/.env.example` 为 `deploy/.env` 并替换密码。
 
@@ -67,13 +67,13 @@ mvn spring-boot:run
 
 配置项通过环境变量覆盖（见 `backend/src/main/resources/application.yml`）：
 
-| 环境变量 | 默认值 | 说明 |
-|---|---|---|
-| `MYSQL_HOST` / `MYSQL_PORT` / `MYSQL_DATABASE` / `MYSQL_USER` / `MYSQL_PASSWORD` | 127.0.0.1 / 3306 / gamesentry / gamesentry / gamesentry_mysql_dev | 数据库连接 |
-| `REDIS_HOST` / `REDIS_PORT` / `REDIS_PASSWORD` | 127.0.0.1 / 6379 / gamesentry_redis_dev | Redis 连接 |
-| `MINIO_ENDPOINT` / `MINIO_ROOT_USER` / `MINIO_ROOT_PASSWORD` / `MINIO_BUCKET` | http://127.0.0.1:9000 / gamesentry / gamesentry_minio_dev / gamesentry-files | MinIO 对象存储 |
-| `JWT_SECRET` | 开发默认值 | JWT 签名密钥（生产必须替换） |
-| `SERVER_PORT` | 8080 | 后端服务端口 |
+| 环境变量                                                                         | 默认值                                                                       | 说明                         |
+| -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------- |
+| `MYSQL_HOST` / `MYSQL_PORT` / `MYSQL_DATABASE` / `MYSQL_USER` / `MYSQL_PASSWORD` | 127.0.0.1 / 3306 / gamesentry / gamesentry / gamesentry_mysql_dev            | 数据库连接                   |
+| `REDIS_HOST` / `REDIS_PORT` / `REDIS_PASSWORD`                                   | 127.0.0.1 / 6379 / gamesentry_redis_dev                                      | Redis 连接                   |
+| `MINIO_ENDPOINT` / `MINIO_ROOT_USER` / `MINIO_ROOT_PASSWORD` / `MINIO_BUCKET`    | http://127.0.0.1:9000 / gamesentry / gamesentry_minio_dev / gamesentry-files | MinIO 对象存储               |
+| `JWT_SECRET`                                                                     | 开发默认值                                                                   | JWT 签名密钥（生产必须替换） |
+| `SERVER_PORT`                                                                    | 8080                                                                         | 后端服务端口                 |
 
 ### 3. 启动前端
 
@@ -100,11 +100,11 @@ npm run dev
 
 ## 设计文档
 
-| 文档 | 内容 |
-|---|---|
-| [docs/需求文档.md](docs/需求文档.md) | 产品需求（v1.12） |
-| [docs/design/01.功能模块梳理.md](docs/design/01.功能模块梳理.md) | 功能模块划分（M01~M15） |
-| [docs/design/02.整体架构设计.md](docs/design/02.整体架构设计.md) | 技术选型与架构 |
-| [docs/design/06.数据库设计.md](docs/design/06.数据库设计.md) | 数据库表结构（34 张表） |
-| [docs/design/07.API接口设计.md](docs/design/07.API接口设计.md) | API 接口契约（123 个接口） |
-| [docs/design/08.设计方案评审结果.md](docs/design/08.设计方案评审结果.md) | 设计评审结论 |
+| 文档                                                                     | 内容                       |
+| ------------------------------------------------------------------------ | -------------------------- |
+| [docs/需求文档.md](docs/需求文档.md)                                     | 产品需求（v1.12）          |
+| [docs/design/01.功能模块梳理.md](docs/design/01.功能模块梳理.md)         | 功能模块划分（M01~M15）    |
+| [docs/design/02.整体架构设计.md](docs/design/02.整体架构设计.md)         | 技术选型与架构             |
+| [docs/design/06.数据库设计.md](docs/design/06.数据库设计.md)             | 数据库表结构（34 张表）    |
+| [docs/design/07.API接口设计.md](docs/design/07.API接口设计.md)           | API 接口契约（123 个接口） |
+| [docs/design/08.设计方案评审结果.md](docs/design/08.设计方案评审结果.md) | 设计评审结论               |
